@@ -18,7 +18,7 @@ I start with people, make systems legible, test them in the real world and keep 
 
 <div>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0xr4j/0xr4j/output/ocean-light.svg" />
-    <img src="https://raw.githubusercontent.com/0xr4j/0xr4j/output/ocean.svg" alt="Contribution snake" width="100%" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0xr4j/0xr4j/output/ocean-light.svg?v=2" />
+    <img src="https://raw.githubusercontent.com/0xr4j/0xr4j/output/ocean.svg?v=2" alt="Contribution snake" width="100%" />
   </picture>
 </div>
