@@ -1,0 +1,29 @@
+name: Generate contribution snake
+
+on:
+  schedule:
+    - cron: "17 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/ocean.svg?palette=github-dark&color_snake=#74f0c0&color_dots=#0b1020,#16406a,#1f7a8c,#3fb8a8,#74f0c0
+            dist/ocean-light.svg?color_snake=#1f7a8c&color_dots=#eef1f6,#bfe3ea,#7cc4d4,#3f99ac,#1f6a7c
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
