@@ -17,8 +17,5 @@ I start with people, make systems legible, test them in the real world and keep 
 <a href="#"><img width="100%" src="./assets/divider.svg" alt="" /></a>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0xr4j/0xr4j/output/profile-green-animate.svg" />
-    <img src="https://raw.githubusercontent.com/0xr4j/0xr4j/output/profile-night-rainbow.svg" alt="3D skyline of my GitHub contributions" width="100%" />
-  </picture>
+  <img src="./assets/core.svg" alt="Spinning wireframe globe with orbiting satellites labelled AI safety, counter-drone, wearables and edge AI" width="100%" />
 </p>
