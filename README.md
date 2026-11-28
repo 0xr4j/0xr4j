@@ -16,9 +16,9 @@ I start with people, make systems legible, test them in the real world and keep 
 
 <a href="#"><img width="100%" src="./assets/divider.svg" alt="" /></a>
 
-<div>
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0xr4j/0xr4j/output/ocean-light.svg?v=2" />
-    <img src="https://raw.githubusercontent.com/0xr4j/0xr4j/output/ocean.svg?v=2" alt="Contribution snake" width="100%" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0xr4j/0xr4j/output/profile-green-animate.svg" />
+    <img src="https://raw.githubusercontent.com/0xr4j/0xr4j/output/profile-night-rainbow.svg" alt="3D skyline of my GitHub contributions" width="100%" />
   </picture>
-</div>
+</p>
