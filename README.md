@@ -1,6 +1,6 @@
 ### Raj Jha
 
-Mathematics & Computing undergraduate at SMVDU and research intern at IIT Indore. I work on bioinformatics, AI safety, and systems that have to hold up outside the lab.
+Mathematics & Computing undergraduate at SMVDU and research intern at IIT Indore. I work on AI safety, bioinformatics, and computational astrobiology.
 
 #### Research
 
