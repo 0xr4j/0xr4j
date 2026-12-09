@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Raj Jha — AI safety, forecasting and real-world systems">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3f5f1"/>
+      <stop offset="1" stop-color="#e4ebe7"/>
+    </linearGradient>
+    <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9d8d2"/><stop offset="1" stop-color="#b9cbc4"/>
+    </linearGradient>
+    <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9fb8b0"/><stop offset="1" stop-color="#8eaaa2"/>
+    </linearGradient>
+    <linearGradient id="h3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6f8f8a"/><stop offset="1" stop-color="#5f7f7b"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="300" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .drift-a { animation: da 28s ease-in-out infinite alternate; }
+    .drift-b { animation: db 36s ease-in-out infinite alternate; }
+    .sun { animation: glow 9s ease-in-out infinite alternate; }
+    @keyframes da { from { transform: translateX(0); } to { transform: translateX(-60px); } }
+    @keyframes db { from { transform: translateX(-40px); } to { transform: translateX(20px); } }
+    @keyframes glow { from { opacity: .55; } to { opacity: .8; } }
+    @media (prefers-reduced-motion: reduce) { .drift-a, .drift-b, .sun { animation: none; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#sky)"/>
+    <circle class="sun" cx="930" cy="118" r="46" fill="#f1dcc3"/>
+    <g class="drift-b">
+      <path d="M-60 210 C 120 170, 260 190, 420 182 S 720 150, 900 176 S 1160 168, 1300 186 L1300 300 L-60 300 Z" fill="url(#h1)"/>
+    </g>
+    <g class="drift-a">
+      <path d="M-60 236 C 140 206, 300 232, 480 220 S 800 200, 980 224 S 1200 214, 1320 230 L1320 300 L-60 300 Z" fill="url(#h2)"/>
+    </g>
+    <path d="M0 266 C 180 246, 360 262, 560 254 S 900 240, 1080 256 S 1200 252, 1200 252 L1200 300 L0 300 Z" fill="url(#h3)"/>
+    <text x="72" y="118" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="54" fill="#2f4441" letter-spacing="0.5">Raj Jha</text>
+    <text x="74" y="158" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#4f6763" letter-spacing="0.4">AI safety · forecasting · systems that work in the field</text>
+  </g>
+</svg>
